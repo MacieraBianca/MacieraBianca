@@ -5,7 +5,7 @@
 - 😄 pronomes: ela/dela
 
 
-<div align="center">
+<!-- <div align="center">
   <a href="https://github.com/MacieraBianca">
     <img height="170em" src="https://github-readme-stats-olive-nine-20.vercel.app/api?username=MacieraBianca&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
     <img height="170em" src="https://github-readme-stats-olive-nine-20.vercel.app/api/top-langs/?username=MacieraBianca&layout=compact&langs_count=7&theme=dracula"/>
@@ -22,7 +22,7 @@
   <img align="center" alt="Bianca-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
   <img align="center" alt="Bianca-typescript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg">
   <img align="right" alt="gif-Bianca" height="130" width="130" style="border-radius: 50px;" src="https://i.pinimg.com/originals/8c/cb/64/8ccb64bb1fbce6543a1f298219c1f0a2.gif">
-</div>
+</div>  -->
 
 ##
  
