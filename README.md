@@ -1,5 +1,5 @@
 ## Olá eu sou a Bianca Macieira 
-- 🌱 Eu sou estudante análise e desenvolvimento de sistemas
+- 🌱 Eu sou estudante de análise e desenvolvimento de sistemas
 - 📱 Meu foco atual de especialização é na área de cybersecurity e desenvolvimento mobile.
 - 📫 contate me pelo email: biancamacieira16@gmail.com
 - 😄 pronomes: ela/dela
